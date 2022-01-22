@@ -1,0 +1,13 @@
+frontend libs
+- typescript
+- vue 3.x
+  - vue-router 4.x
+    - hash mode: 현재는 hash mode로...
+    - history mode
+  - vuex 4.x
+  - vue-class-component 8.x
+- babel
+- lint: eslint, airbnb style
+- unit test: jest
+- e2e test: cypress
+- css: less
